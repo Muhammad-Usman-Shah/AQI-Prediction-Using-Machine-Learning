@@ -21,8 +21,8 @@ For a next-day forecast, I would use only readings available by the previous day
 
 ## Course submission
 
-- [Project Report](AQI_Prediction_Project_Report.pdf.pdf)
-- [Prediction Results](AQI_Prediction_Results.pdf.pdf)
+- [Project Report](AQI_Prediction_Project_Report.pdf)
+- [Prediction Results](AQI_Prediction_Results.pdf)
 
 ## Project Team
 
